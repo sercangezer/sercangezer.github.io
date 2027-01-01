@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /*.pdf$
+Disallow: /src/
+Disallow: /scripts/
 
 Sitemap: https://sercangezer.com.tr/sitemap.xml
