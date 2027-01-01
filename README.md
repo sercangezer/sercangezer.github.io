@@ -1,41 +1,40 @@
-# sercangezer.com.tr
+# Sercan Gezer
 
-Personal portfolio of **Sercan Gezer** — Lead On-Premise Kubernetes & Platform Engineer, CNCF Kubestronaut.
+**Lead On-Premise Kubernetes & Platform Engineer · CNCF Kubestronaut**
 
-- Türkçe: <https://sercangezer.com.tr/>
-- English: <https://sercangezer.com.tr/en/>
-- LinkedIn: <https://www.linkedin.com/in/sercangezer/>
+📍 Ankara, Türkiye
 
-A single static, terminal-styled page: no framework, no external requests. Hosted on GitHub Pages from the `main` branch.
+I build and run Kubernetes platforms for enterprise, microservice-based applications in air-gapped, on-premise environments, both hands-on and as team lead. Starting from the virtualization layer, I design the declarative (Infrastructure as Code) provisioning of operating systems, networking and Kubernetes clusters, manage automated delivery with CI/CD and GitOps, and coordinate the observability and Day-2 operations that keep systems up to date and stable.
 
-## Editing
+🌐 **Portfolio:** [sercangezer.com.tr](https://sercangezer.com.tr/) (Türkçe) · [sercangezer.com.tr/en](https://sercangezer.com.tr/en/) (English)
 
-All content lives in one file, `src/page.html`, which holds both languages: elements with class `tr` are Turkish, elements with class `en` are English.
+## Certifications
 
-After changing it, regenerate the two published pages and commit them together with the source:
-
-```sh
-python3 scripts/build.py
-```
-
-This writes `index.html` (Turkish, served at `/`) and `en/index.html` (English, served at `/en/`). Do not edit those two files by hand; they are overwritten on every build.
-
-To preview locally:
-
-```sh
-python3 -m http.server 8765
-# http://localhost:8765/  and  http://localhost:8765/en/
-```
-
-## Files
-
-| Path | Purpose |
+| | |
 |---|---|
-| `src/page.html` | Source page with both languages |
-| `scripts/build.py` | Generates `index.html` and `en/index.html` (Python 3, no dependencies) |
-| `404.html` | Redirects unknown addresses to the home page |
-| `SercanGEZER_Lead_Kubernetes_Platform_Engineer.pdf` | Résumé offered by the download button |
-| `assets/og-image.png` | Preview image shown when the link is shared |
-| `sitemap.xml`, `robots.txt` | Search engine settings |
-| `google*.html`, `yandex_*.html` | Search console ownership verification |
-| `CNAME` | Custom domain for GitHub Pages |
+| **CNCF Kubestronaut** | [Credly](https://www.credly.com/badges/92d4fef9-bf40-47a4-8d69-64de7e81e6e8) |
+| **CKS** — Certified Kubernetes Security Specialist | [Credly](https://www.credly.com/badges/0d00bc3c-571c-4f51-94b2-1217af8258d6) |
+| **CKA** — Certified Kubernetes Administrator | [Credly](https://www.credly.com/badges/73de909b-7530-4de1-a769-59e7e4492403) |
+| **CKAD** — Certified Kubernetes Application Developer | [Credly](https://www.credly.com/badges/39ef13fc-d773-400f-88a5-90ae4cfc3a95) |
+| **KCSA** — Kubernetes and Cloud Native Security Associate | [Credly](https://www.credly.com/badges/aaf6054d-c24a-47a5-8479-742ae6b57c15) |
+| **KCNA** — Kubernetes and Cloud Native Associate | [Credly](https://www.credly.com/badges/eb3628f7-997e-43d1-96ed-9e6a2d14f660) |
+
+## What I work with
+
+- **Kubernetes & containers:** air-gapped Kubernetes architecture, RKE2, K3s, Rancher, Helm, Kustomize, Docker, containerd, etcd HA
+- **Cluster networking & storage:** CNI/CSI, MetalLB, Ingress, Istio, CoreDNS, cert-manager, Longhorn, NFS
+- **Virtualization & Linux:** Proxmox VE, KVM, VMware ESXi, RHEL, Ubuntu Server, Oracle Linux
+- **IaC, CI/CD & GitOps:** Terraform, OpenTofu, Packer, Ansible, Argo CD, Jenkins, Azure DevOps, Sonatype Nexus 3
+- **Security & hardening:** Linux and Kubernetes hardening, RBAC, NetworkPolicy
+- **Observability:** Prometheus, Grafana, Loki, ELK Stack, Fluent Bit, Jaeger, Kiali, Zabbix
+
+## Experience
+
+- **Lead On-Premise Kubernetes & Platform Engineer** — ASELSAN SST via ERKUT Savunma Havacılık ve Uzay Teknolojileri · 09/2023 – present
+- **Linux/Unix System Administrator** — Türk Telekom via GANTEK Teknoloji · 04/2023 – 09/2023
+- **Site Reliability Engineer (SRE)** — ASELSAN SST via OBSS · 03/2022 – 03/2023
+- **Systems & Technology Specialist** — PANKOBİRLİK · 03/2019 – 03/2022
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/sercangezer/) · [YouTube](https://www.youtube.com/@SercanGEZER) · [sercangezer.com.tr](https://sercangezer.com.tr/)
