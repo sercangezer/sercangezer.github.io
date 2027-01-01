@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /*.pdf$
 
-Sitemap: https://www.sercangezer.com.tr/sitemap.xml
-Sitemap: https://www.sercangezer.com.tr/atom.xml
-Sitemap: https://www.sercangezer.com.tr/feed-articles.xml
+Sitemap: https://sercangezer.com.tr/sitemap.xml
