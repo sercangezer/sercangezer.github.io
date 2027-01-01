@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="tr" data-lang="tr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sercan Gezer | Lead On-Premise Kubernetes &amp; Platform Engineer</title>
+<meta name="description" content="Sercan Gezer — Lead On-Premise Kubernetes &amp; Platform Engineer ve CNCF Kubestronaut (CKA, CKAD, CKS, KCNA, KCSA). Air-gapped on-premise Kubernetes, Linux, DevOps, IaC, GitOps ve gözlemlenebilirlik. Ankara.">
+<meta name="author" content="Sercan Gezer">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://sercangezer.com.tr/">
+<link rel="alternate" hreflang="tr" href="https://sercangezer.com.tr/">
+<link rel="alternate" hreflang="en" href="https://sercangezer.com.tr/en/">
+<link rel="alternate" hreflang="x-default" href="https://sercangezer.com.tr/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="16x16">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Sercan Gezer">
+<meta property="og:title" content="Sercan Gezer | Lead On-Premise Kubernetes &amp; Platform Engineer">
+<meta property="og:description" content="CNCF Kubestronaut. Air-gapped, on-premise Kubernetes platformları: Linux, IaC, GitOps, gözlemlenebilirlik ve Day-2 operasyonları.">
+<meta property="og:url" content="https://sercangezer.com.tr/">
+<meta property="og:image" content="https://sercangezer.com.tr/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sercan Gezer — Lead On-Premise Kubernetes &amp; Platform Engineer, CNCF Kubestronaut">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="profile:first_name" content="Sercan">
+<meta property="profile:last_name" content="Gezer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sercan Gezer | Lead On-Premise Kubernetes &amp; Platform Engineer">
+<meta name="twitter:description" content="CNCF Kubestronaut. Air-gapped, on-premise Kubernetes, Linux, DevOps, IaC, GitOps.">
+<meta name="twitter:image" content="https://sercangezer.com.tr/assets/og-image.png">
+<meta name="theme-color" content="#0a0d13">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfilePage","url":"https://sercangezer.com.tr/","name":"Sercan Gezer | Lead On-Premise Kubernetes & Platform Engineer","inLanguage":["tr","en"],"mainEntity":{"@type":"Person","@id":"https://sercangezer.com.tr/#person","name":"Sercan Gezer","url":"https://sercangezer.com.tr/","image":"https://sercangezer.com.tr/assets/og-image.png","jobTitle":"Lead On-Premise Kubernetes & Platform Engineer","description":"Lead On-Premise Kubernetes & Platform Engineer, CNCF Kubestronaut. Air-gapped on-premise Kubernetes, Linux, DevOps, Infrastructure as Code, GitOps, observability.","address":{"@type":"PostalAddress","addressLocality":"Ankara","addressCountry":"TR"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Kyrgyz-Turkish Manas University"},"knowsLanguage":["tr","en"],"knowsAbout":["Kubernetes","Air-gapped Kubernetes","On-premise Kubernetes","RKE2","Linux","Red Hat Enterprise Linux","DevOps","Platform Engineering","Infrastructure as Code","Terraform","OpenTofu","Ansible","GitOps","Argo CD","Helm","Proxmox VE","KVM","VMware ESXi","Prometheus","Grafana","Site Reliability Engineering"],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"CNCF Kubestronaut","credentialCategory":"certification","url":"https://www.credly.com/badges/92d4fef9-bf40-47a4-8d69-64de7e81e6e8","recognizedBy":{"@type":"Organization","name":"Cloud Native Computing Foundation"}},{"@type":"EducationalOccupationalCredential","name":"Certified Kubernetes Security Specialist (CKS)","credentialCategory":"certification","url":"https://www.credly.com/badges/0d00bc3c-571c-4f51-94b2-1217af8258d6","recognizedBy":{"@type":"Organization","name":"Cloud Native Computing Foundation"}},{"@type":"EducationalOccupationalCredential","name":"Certified Kubernetes Administrator (CKA)","credentialCategory":"certification","url":"https://www.credly.com/badges/73de909b-7530-4de1-a769-59e7e4492403","recognizedBy":{"@type":"Organization","name":"Cloud Native Computing Foundation"}},{"@type":"EducationalOccupationalCredential","name":"Certified Kubernetes Application Developer (CKAD)","credentialCategory":"certification","url":"https://www.credly.com/badges/39ef13fc-d773-400f-88a5-90ae4cfc3a95","recognizedBy":{"@type":"Organization","name":"Cloud Native Computing Foundation"}},{"@type":"EducationalOccupationalCredential","name":"Kubernetes and Cloud Native Security Associate (KCSA)","credentialCategory":"certification","url":"https://www.credly.com/badges/aaf6054d-c24a-47a5-8479-742ae6b57c15","recognizedBy":{"@type":"Organization","name":"Cloud Native Computing Foundation"}},{"@type":"EducationalOccupationalCredential","name":"Kubernetes and Cloud Native Associate (KCNA)","credentialCategory":"certification","url":"https://www.credly.com/badges/eb3628f7-997e-43d1-96ed-9e6a2d14f660","recognizedBy":{"@type":"Organization","name":"Cloud Native Computing Foundation"}}],"sameAs":["https://www.linkedin.com/in/sercangezer/","https://github.com/sercangezer","https://www.youtube.com/@SercanGEZER"]}}
+</script>
+<script>
+(function () {
+  var d = document.documentElement, s = {};
+  try { s = { t: localStorage.getItem('theme') }; } catch (e) {}
+  if (s.t === 'light' || s.t === 'dark') d.dataset.theme = s.t;
+})();
+</script>
+<style>
+:root {
+  --bg: #0a0d13; --panel: #10151e; --line: #1f2836; --text: #c5cfdb; --dim: #7c899b;
+  --bright: #f0f4f9; --accent: #6ea8ff; --ok: #4fd18b; --warn: #e8b04a;
+  --c1: #6ea8ff; --c2: #e8b04a; --c3: #4fd18b; --c4: #b794f6; --c5: #56c8d8; --c6: #ff8f70; --c7: #f27fb8;
+  --mono: "JetBrains Mono", "Cascadia Code", "Fira Code", "SF Mono", ui-monospace, Menlo, Consolas, "DejaVu Sans Mono", monospace;
+  color-scheme: dark;
+}
+[data-theme="light"] {
+  --bg: #f3f0e8; --panel: #fbf9f3; --line: #d8d2c3; --text: #30353d; --dim: #697180;
+  --bright: #0d1015; --accent: #1f55c4; --ok: #157a46; --warn: #8f5d00;
+  --c1: #1f55c4; --c2: #8f5d00; --c3: #157a46; --c4: #6d3fc4; --c5: #0f7285; --c6: #b8431f; --c7: #ad2a6c;
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 15px/1.7 var(--mono); -webkit-text-size-adjust: 100%;
+  padding-bottom: 5rem;
+}
+[data-lang="tr"] .en, [data-lang="en"] .tr { display: none !important; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+::selection { background: var(--accent); color: var(--bg); }
+button { font: inherit; color: inherit; cursor: pointer; }
+.wrap { max-width: 940px; margin: 0 auto; padding: 0 max(1.25rem, env(safe-area-inset-left)) 0 max(1.25rem, env(safe-area-inset-right)); }
+
+/* title bar */
+.bar {
+  position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(8px); border-bottom: 1px solid var(--line);
+}
+.bar .wrap { display: flex; align-items: center; gap: 1rem; height: 3.1rem; }
+.host { color: var(--bright); font-weight: 700; white-space: nowrap; }
+.host:hover { text-decoration: none; }
+.host i { font-style: normal; color: var(--ok); }
+.bar nav { display: flex; gap: 1.1rem; margin-left: auto; font-size: .87rem; }
+.bar nav a { color: var(--dim); }
+.bar nav a:hover { color: var(--bright); text-decoration: none; }
+.toggles { display: flex; gap: .4rem; }
+.tg {
+  display: inline-block; text-align: center; background: none; border: 1px solid var(--line); border-radius: 4px; color: var(--dim);
+  font-size: .78rem; padding: .18rem .5rem; line-height: 1.5;
+}
+.tg:hover { color: var(--bright); border-color: var(--dim); text-decoration: none; }
+
+/* prompt lines */
+.cmd { margin: 0 0 1.1rem; font-size: 1rem; font-weight: 400; color: var(--bright); overflow-wrap: anywhere; }
+.cmd .ps { color: var(--ok); user-select: none; }
+.cmd .ps b { color: var(--accent); font-weight: 400; }
+.cmd .note { color: var(--dim); white-space: nowrap; }
+section { padding: 2.6rem 0 0; --sec: var(--accent); }
+section + section { margin-top: 3rem; border-top: 1px solid var(--line); }
+#about { --sec: var(--c1); } #certs { --sec: var(--c2); } #experience { --sec: var(--c3); }
+#work { --sec: var(--c7); } #skills { --sec: var(--c4); } #education { --sec: var(--c5); } #contact { --sec: var(--c6); }
+.sec { margin: 0 0 1.3rem; font-weight: 400; }
+.sec .cmd { display: block; margin: 0 0 .5rem; font-size: .9rem; color: var(--dim); }
+.sec .cmd .ps { color: var(--sec); }
+.sec .ttl { display: block; color: var(--bright); font-size: 1.55rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; padding-left: .8rem; border-left: 4px solid var(--sec); }
+section .tbl, section .yaml { border-top: 2px solid var(--sec); }
+.prose mark { color: var(--bright); }
+
+/* hero */
+.hero { padding-top: 3rem; }
+h1 {
+  margin: .2rem 0 .3rem; color: var(--bright); letter-spacing: -.03em; line-height: 1.05;
+  font-size: clamp(2.3rem, 8.5vw, 4.6rem); font-weight: 800;
+}
+.cursor { display: inline-block; width: .55em; height: .95em; margin-left: .12em; background: var(--accent); vertical-align: -.08em; animation: blink 1.1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.role { color: var(--text); font-size: clamp(.98rem, 2.4vw, 1.15rem); margin: 0 0 1.6rem; }
+.role b { color: var(--warn); font-weight: 400; }
+.desc { display: grid; grid-template-columns: 8.5rem 1fr; gap: .1rem 1rem; margin: 0 0 1.7rem; }
+.desc dt { color: var(--dim); }
+.desc dd { margin: 0; color: var(--text); overflow-wrap: anywhere; }
+.run { color: var(--ok); }
+.run::before { content: "●"; margin-right: .45em; animation: pulse 2.4s ease-in-out infinite; display: inline-block; }
+@keyframes pulse { 50% { opacity: .35; } }
+.label { display: inline-block; border: 1px solid var(--line); border-radius: 3px; padding: 0 .45em; margin: .15rem .3rem .15rem 0; font-size: .85rem; color: var(--dim); background: var(--panel); }
+.label em { font-style: normal; color: var(--accent); }
+.actions { display: flex; flex-wrap: wrap; gap: .7rem; }
+.btn {
+  display: inline-block; border: 1px solid var(--accent); border-radius: 4px; padding: .5rem 1rem;
+  color: var(--accent); background: none;
+}
+.btn:hover { background: var(--accent); color: var(--bg); text-decoration: none; }
+.btn.primary { background: var(--accent); color: var(--bg); font-weight: 700; }
+.btn.primary:hover { filter: brightness(1.12); }
+.btn.cv { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; background: var(--warn); border-color: var(--warn); color: var(--bg); font-weight: 700; }
+.btn.cv:hover { background: var(--warn); filter: brightness(1.12); }
+.btn.cv svg { flex: none; }
+
+.prose { margin: 0; }
+.prose mark { background: none; }
+
+/* tables */
+.tbl { border: 1px solid var(--line); border-radius: 6px; background: var(--panel); overflow: hidden; }
+.row, .thead { display: grid; gap: .2rem 1rem; padding: .6rem 1rem; align-items: baseline; }
+.thead { color: var(--dim); font-size: .78rem; letter-spacing: .08em; border-bottom: 1px solid var(--line); }
+.row + .row { border-top: 1px solid var(--line); }
+.certs .row, .certs .thead { grid-template-columns: 9.5rem 1fr 5.5rem; }
+.certs .row strong, .exp .when { color: var(--sec); }
+.certs .row.top { background: color-mix(in srgb, var(--sec) 9%, transparent); }
+.certs .row a { text-align: right; white-space: nowrap; }
+.certs .thead span:last-child { text-align: right; }
+
+/* experience */
+.exp .job { display: grid; grid-template-columns: 1fr auto; gap: .1rem 1rem; padding: .8rem 1rem; align-items: baseline; }
+.job + .job { border-top: 1px solid var(--line); }
+.exp .title { color: var(--bright); font-weight: 700; }
+.exp .org { grid-column: 1; color: var(--dim); font-size: .9rem; }
+.exp .when { text-align: right; white-space: nowrap; font-size: .9rem; }
+.exp .state { grid-column: 2; text-align: right; font-size: .82rem; color: var(--dim); }
+.exp .state.run { color: var(--ok); }
+
+/* cases */
+.case { padding: 1rem; }
+.case + .case { border-top: 1px solid var(--line); }
+.case h3 { margin: 0 0 .7rem; font-size: 1rem; color: var(--bright); }
+.case .no { color: var(--sec); margin-right: .8rem; font-weight: 400; }
+.case dl { display: grid; grid-template-columns: 6.5rem 1fr; gap: .35rem 1rem; margin: 0 0 .8rem; }
+.case dt { color: var(--sec); font-size: .88rem; }
+.case dd { margin: 0; }
+.case dd.res { color: var(--bright); }
+
+/* skills */
+.ns { display: grid; grid-template-columns: 14rem 1fr; gap: .4rem 1rem; padding: .9rem 1rem; }
+.ns + .ns { border-top: 1px solid var(--line); }
+.ns h3 { margin: 0; font-size: .95rem; font-weight: 400; color: var(--sec); }
+.ns h3 small { display: block; color: var(--dim); font-size: .8rem; }
+.chips { display: flex; flex-wrap: wrap; gap: .35rem; align-content: flex-start; align-items: flex-start; }
+.chips > span { border: 1px solid var(--line); border-radius: 3px; padding: .05rem .55rem; font-size: .87rem; background: var(--bg); }
+.chips > span.hot { border-color: color-mix(in srgb, var(--sec) 55%, var(--line)); color: var(--bright); }
+
+/* yaml */
+.yaml { margin: 0; padding: 1rem; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font: inherit; white-space: pre-wrap; overflow-wrap: anywhere; }
+.yaml .k { color: var(--sec); } .yaml .c { color: var(--dim); } .yaml .s { color: var(--bright); }
+
+/* contact */
+.contact .row { grid-template-columns: 7rem 1fr auto; }
+.contact .row > span:first-child { color: var(--sec); }
+.contact .row a { overflow-wrap: anywhere; }
+.mini { background: none; border: 1px solid var(--line); border-radius: 3px; font-size: .78rem; padding: .05rem .5rem; color: var(--dim); }
+.mini:hover { color: var(--bright); border-color: var(--dim); }
+
+footer { margin-top: 3.5rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--dim); font-size: .85rem; }
+footer p { margin: 0 0 .3rem; }
+
+/* command bar */
+.shell { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; padding-bottom: env(safe-area-inset-bottom); background: var(--panel); border-top: 1px solid var(--line); }
+.shell form { display: flex; align-items: center; gap: .6rem; height: 3rem; }
+.shell label { color: var(--ok); white-space: nowrap; }
+.shell label b { color: var(--accent); font-weight: 400; }
+.shell input { flex: 1; min-width: 0; background: none; border: 0; outline: 0; color: var(--bright); font: inherit; font-size: 16px; caret-color: var(--accent); }
+.shell input::placeholder { color: var(--dim); opacity: .8; }
+.shell kbd { border: 1px solid var(--line); border-radius: 3px; padding: 0 .4em; font: inherit; font-size: .75rem; color: var(--dim); }
+#out { max-height: 40vh; overflow: auto; border-bottom: 1px solid var(--line); padding: .7rem 0; white-space: pre-wrap; font-size: .9rem; }
+#out[hidden] { display: none; }
+#out .echo { color: var(--dim); }
+#out .err { color: var(--warn); }
+#out b { color: var(--accent); font-weight: 400; }
+
+@media (max-width: 960px) {
+  html { scroll-padding-top: 6.5rem; }
+  .bar .wrap { flex-wrap: wrap; height: auto; padding-top: .45rem; gap: 0 1rem; }
+  .toggles { margin-left: auto; }
+  .bar nav { order: 3; margin: 0 -1.25rem; padding: 0 1.25rem; width: calc(100% + 2.5rem); gap: 0; overflow-x: auto; scrollbar-width: none; }
+  .bar nav::-webkit-scrollbar { display: none; }
+  .bar nav a { padding: .55rem .9rem .6rem 0; white-space: nowrap; }
+}
+@media (max-width: 720px) {
+  body { font-size: 14px; }
+  html { scroll-padding-top: 6.5rem; }
+  .shell kbd, .user { display: none; }
+  .bar .wrap { flex-wrap: wrap; height: auto; padding-top: .45rem; gap: 0 1rem; }
+  .toggles { margin-left: auto; }
+  .tg { min-width: 2.4rem; min-height: 2rem; }
+  .bar nav { order: 3; width: 100%; margin: 0 -1.25rem; padding: 0 1.25rem; width: calc(100% + 2.5rem); gap: 0; overflow-x: auto; scrollbar-width: none; }
+  .bar nav::-webkit-scrollbar { display: none; }
+  .bar nav a { padding: .55rem .9rem .6rem 0; white-space: nowrap; }
+  .mini { padding: .3rem .7rem; }
+  .btn { flex: 1 1 auto; text-align: center; }
+  .ns { padding: .8rem; }
+  .row, .exp .job { padding-left: .8rem; padding-right: .8rem; }
+  .desc { grid-template-columns: 1fr; gap: 0; }
+  .desc dt { margin-top: .5rem; font-size: .8rem; }
+  .thead { display: none; }
+  .certs .row { grid-template-columns: 1fr auto; }
+  .certs .row span { grid-column: 1 / -1; grid-row: 2; color: var(--dim); font-size: .88rem; }
+  .exp .job { grid-template-columns: 1fr; }
+  .exp .when, .exp .state { grid-column: 1; text-align: left; }
+  .ns { grid-template-columns: 1fr; }
+  .case dl { grid-template-columns: 1fr; gap: 0; }
+  .case dt { margin-top: .5rem; }
+  .case { padding: .8rem; }
+  .contact .row { grid-template-columns: 1fr auto; }
+  .contact .row > span:first-child { grid-column: 1 / -1; font-size: .8rem; }
+}
+@media (max-width: 400px) {
+  .host { font-size: .7rem; }
+  .tg { min-width: 2.1rem; }
+  .wrap { padding: 0 .9rem; }
+  .bar nav { margin: 0 -.9rem; padding: 0 .9rem; width: calc(100% + 1.8rem); }
+}
+/* motion */
+.bar nav a { transition: color .2s; border-bottom: 2px solid transparent; }
+.bar nav a.active { color: var(--bright); border-bottom-color: var(--nav, var(--accent)); }
+.chips > span, .row, .job, .case, .btn, .label, .tg { transition: transform .18s ease, border-color .18s, background-color .18s, color .18s, filter .18s; }
+.chips > span:hover { transform: translateY(-2px); border-color: var(--sec); color: var(--bright); }
+.row:hover, .job:hover, .case:hover { background-color: color-mix(in srgb, var(--sec) 7%, transparent); }
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: none; }
+.btn.cv svg { transition: transform .2s; }
+.btn.cv:hover svg { transform: translateY(2px); }
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes rise { from { opacity: 0; transform: translateY(12px); } }
+  @keyframes fade { from { opacity: 0; } }
+  @keyframes typeline { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+  @keyframes bar { from { border-left-color: transparent; padding-left: 0; } }
+  @keyframes pop { from { opacity: 0; transform: scale(.85); } }
+  .hero h1, .hero .role { animation: rise .6s both; }
+  .hero .role { animation-delay: .15s; }
+  .hero .desc > * { animation: rise .4s both; animation-delay: calc(.5s + var(--i, 0) * .09s); }
+  .hero .label { animation: pop .3s both; animation-delay: calc(1.05s + var(--i, 0) * .08s); }
+  .hero .actions { animation: rise .5s 1.2s both; }
+  .js section.reveal > * { opacity: 0; }
+  .js section.reveal.in > * { opacity: 1; }
+  .js section.in .sec .cmd { animation: typeline .7s steps(30, end) both; }
+  .js section.in .sec .ttl { animation: bar .5s .25s both, fade .5s .25s both; }
+  .js section.in > .prose, .js section.in > .tbl, .js section.in > .yaml { animation: rise .55s .35s both; }
+  .js section.in .row, .js section.in .job, .js section.in .ns, .js section.in .case { animation: rise .45s both; animation-delay: calc(.45s + var(--i, 0) * .07s); }
+  .js section.in .chips > span { animation: pop .3s both; animation-delay: calc(.55s + var(--i, 0) * .07s + var(--j, 0) * .025s); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .cursor, .run::before { animation: none; }
+}
+@media print { .bar, .shell { display: none; } body { padding: 0; } }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="host" href="#top">sercan<i>@</i><span class="tr">bilgisayar-mühendisi</span><span class="en">computer-engineer</span></a>
+    <nav aria-label="Bölümler">
+      <a href="#about"><span class="tr">özet</span><span class="en">about</span></a>
+      <a href="#certs"><span class="tr">sertifikalar</span><span class="en">certs</span></a>
+      <a href="#experience"><span class="tr">deneyim</span><span class="en">experience</span></a>
+      <a href="#work"><span class="tr">çözümler</span><span class="en">work</span></a>
+      <a href="#skills"><span class="tr">yetkinlikler</span><span class="en">skills</span></a>
+      <a href="#contact"><span class="tr">iletişim</span><span class="en">contact</span></a>
+    </nav>
+    <div class="toggles">
+      <a class="tg" id="langBtn" href="/en/" hreflang="en" lang="en" aria-label="English">EN</a>
+      <button class="tg" id="themeBtn" type="button" aria-label="Tema / Theme">◐</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+  <section class="hero">
+    <p class="cmd"><span class="ps"><span class="user">sercan@<span class="tr">bilgisayar-mühendisi</span><span class="en">computer-engineer</span>:</span><b>~</b>$ </span><span id="typed">kubectl describe engineer sercan-gezer</span></p>
+    <h1>Sercan Gezer<span class="cursor" aria-hidden="true"></span></h1>
+    <p class="role">Lead On-Premise Kubernetes &amp; Platform Engineer <span aria-hidden="true">·</span> <b>CNCF Kubestronaut</b></p>
+
+    <dl class="desc">
+      <dt>Name:</dt><dd>sercan-gezer</dd>
+      <dt>Namespace:</dt><dd>Kubernetes / Linux / DevOps / Container / Virtualization / Airgap / Onpremise</dd>
+      <dt>Status:</dt><dd><span class="run">Running</span></dd>
+      <dt>Node:</dt><dd>Ankara/TÜRKİYE</dd>
+      <dt>Labels:</dt><dd>
+        <span class="label">cncf/kubestronaut=<em>true</em></span><span class="label">env=<em>air-gapped</em></span><span class="label">infra=<em>on-premise</em></span><span class="label">role=<em>tech-lead</em></span>
+      </dd>
+    </dl>
+
+    <div class="actions">
+      <a class="btn primary" href="#contact">./<span class="tr">iletisim</span><span class="en">contact</span>.sh</a>
+      <a class="btn cv" href="/SercanGEZER_Lead_Kubernetes_Platform_Engineer.pdf" download><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6.5 10.5 12 16l5.500-5.500M4 20h16"/></svg><span class="tr">Özgeçmişi indir</span><span class="en">Download CV</span> (PDF)</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>cat <span class="tr">ozet</span><span class="en">about</span>.md</span><span class="ttl"><span class="tr">Özet</span><span class="en">About</span></span></h2>
+    <p class="prose tr">Kritik altyapı projelerinde mikroservis mimarisindeki kurumsal web uygulamalarının platform yaşam döngüsünde <mark>hem uygulayıcı hem de takım lideri</mark> olarak görev yapıyorum. Sanallaştırma katmanından başlayarak işletim sistemi, ağ ve <mark>on-premise Kubernetes</mark> kümelerinin uygulama ihtiyaçları doğrultusunda deklaratif (Infrastructure as Code) yaklaşımla oluşturulmasını ve otomasyonunu tasarlarken, ekibin teknik koordinasyonunu ve mentorluğunu yürütüyorum. Hazırladığımız hedef ortamlara yazılımın otomatik dağıtımını (<mark>CI/CD &amp; GitOps</mark>) yönetiyor; sistemin sürekli güncel ve stabil çalışmasını sağlayan gözlemlenebilirlik ve <mark>Day-2 operasyon</mark> süreçlerini koordine ediyorum.</p>
+    <p class="prose en">I work on the platform lifecycle of enterprise, microservice-based web applications in critical-infrastructure projects, <mark>both hands-on and as team lead</mark>. Starting from the virtualization layer, I design the declarative (Infrastructure as Code) provisioning and automation of operating systems, networking and <mark>on-premise Kubernetes</mark> clusters around application needs, while running the team's technical coordination and mentoring. I manage automated software delivery (<mark>CI/CD &amp; GitOps</mark>) to the environments we build, and coordinate the observability and <mark>Day-2 operations</mark> that keep systems up to date and stable.</p>
+  </section>
+
+  <section id="certs">
+    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>kubectl get certificates -n cncf</span><span class="ttl"><span class="tr">Sertifikalar</span><span class="en">Certifications</span></span></h2>
+    <div class="tbl certs">
+      <div class="thead"><span>NAME</span><span>DESCRIPTION</span><span>VERIFY</span></div>
+      <div class="row top"><strong>Kubestronaut</strong><span><span class="tr">CNCF Kubestronaut — beş Kubernetes sertifikasının tamamı</span><span class="en">CNCF Kubestronaut — all five Kubernetes certifications</span></span><a href="https://www.credly.com/badges/92d4fef9-bf40-47a4-8d69-64de7e81e6e8" target="_blank" rel="noopener">credly ↗</a></div>
+      <div class="row"><strong>CKS</strong><span>Certified Kubernetes Security Specialist</span><a href="https://www.credly.com/badges/0d00bc3c-571c-4f51-94b2-1217af8258d6" target="_blank" rel="noopener">credly ↗</a></div>
+      <div class="row"><strong>CKA</strong><span>Certified Kubernetes Administrator</span><a href="https://www.credly.com/badges/73de909b-7530-4de1-a769-59e7e4492403" target="_blank" rel="noopener">credly ↗</a></div>
+      <div class="row"><strong>CKAD</strong><span>Certified Kubernetes Application Developer</span><a href="https://www.credly.com/badges/39ef13fc-d773-400f-88a5-90ae4cfc3a95" target="_blank" rel="noopener">credly ↗</a></div>
+      <div class="row"><strong>KCSA</strong><span>Kubernetes and Cloud Native Security Associate</span><a href="https://www.credly.com/badges/aaf6054d-c24a-47a5-8479-742ae6b57c15" target="_blank" rel="noopener">credly ↗</a></div>
+      <div class="row"><strong>KCNA</strong><span>Kubernetes and Cloud Native Associate</span><a href="https://www.credly.com/badges/eb3628f7-997e-43d1-96ed-9e6a2d14f660" target="_blank" rel="noopener">credly ↗</a></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>kubectl get deployments -n <span class="tr">kariyer</span><span class="en">career</span></span><span class="ttl"><span class="tr">İş Deneyimi</span><span class="en">Experience</span></span></h2>
+    <div class="tbl exp">
+
+      <div class="job">
+            <span class="title">Lead On-Premise Kubernetes &amp; Platform Engineer</span>
+            <span class="when">09/2023 → <span class="tr">halen</span><span class="en">present</span></span>
+            <span class="org">ASELSAN SST <span aria-hidden="true">·</span> via ERKUT Savunma Havacılık ve Uzay Teknolojileri <span aria-hidden="true">·</span> Ankara</span>
+            <span class="state run">Running</span>
+      </div>
+
+      <div class="job">
+            <span class="title"><span class="tr">Linux/Unix Sistem Yöneticisi</span><span class="en">Linux/Unix System Administrator</span></span>
+            <span class="when">04/2023 → 09/2023</span>
+            <span class="org">TÜRK TELEKOM <span aria-hidden="true">·</span> via GANTEK Teknoloji <span aria-hidden="true">·</span> Ankara</span>
+            <span class="state">Completed</span>
+      </div>
+
+      <div class="job">
+            <span class="title">Site Reliability Engineer (SRE)</span>
+            <span class="when">03/2022 → 03/2023</span>
+            <span class="org">ASELSAN SST <span aria-hidden="true">·</span> via Open Business Software Solutions (OBSS) <span aria-hidden="true">·</span> Ankara</span>
+            <span class="state">Completed</span>
+      </div>
+
+      <div class="job">
+            <span class="title"><span class="tr">Sistem ve Teknoloji Uzmanı</span><span class="en">Systems &amp; Technology Specialist</span></span>
+            <span class="when">03/2019 → 03/2022</span>
+            <span class="org">S.S. Pancar Ekicileri Kooperatifleri Birliği (PANKOBİRLİK) <span aria-hidden="true">·</span> Ankara</span>
+            <span class="state">Completed</span>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="work">
+    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>kubectl get <span class="tr">cozumler</span><span class="en">solutions</span></span><span class="ttl"><span class="tr">Neyi Çözdüm</span><span class="en">What I've Solved</span></span></h2>
+    <div class="tbl cases">
+      <article class="case">
+        <h3><span class="no">01</span><span class="tr">Air-gap/On-premise ortamlarda deklaratif altyapı + platform kurulumunun geliştirilmesi</span><span class="en">Developing declarative infrastructure + platform installation for air-gapped/on-premise environments</span></h3>
+        <dl>
+          <dt><span class="tr">sorun</span><span class="en">problem</span></dt><dd><span class="tr">İnternete kapalı, on-premise ortamlarda sanal sunucudan Kubernetes'e ve platform servislerine kadar her katmanın elle kurulması, ortamların birbirinden farklılaşmasına yol açıyor.</span><span class="en">In air-gapped, on-premise environments, installing every layer by hand, from virtual servers up to Kubernetes and platform services, lets environments drift apart.</span></dd>
+          <dt><span class="tr">yaklaşım</span><span class="en">approach</span></dt><dd><span class="tr">Sunucu ve işletim sistemi katmanını OpenTofu, Terraform ve Packer ile deklaratif olarak tanımladım; Kubernetes kurulumu için Ansible tabanlı küme otomasyonları geliştirdim; platform bileşenlerinin paketleme ve dağıtımını Helm, Kustomize ve Argo CD üzerine kurdum.</span><span class="en">Defined the server and operating-system layer declaratively with OpenTofu, Terraform and Packer; developed Ansible-based cluster automation for Kubernetes installation; built packaging and delivery of platform components on Helm, Kustomize and Argo CD.</span></dd>
+          <dt><span class="tr">sonuç</span><span class="en">outcome</span></dt><dd class="res"><span class="tr">Sanal sunucudan platform servislerine kadar kod olarak tanımlı, standart ve tekrarlanabilir bir kurulum.</span><span class="en">A standard, repeatable installation defined as code, from virtual servers up to platform services.</span></dd>
+        </dl>
+        <div class="chips"><span>OpenTofu</span><span>Terraform</span><span>Packer</span><span>Ansible</span><span>Helm</span><span>Kustomize</span><span>Argo CD</span></div>
+      </article>
+      <article class="case">
+        <h3><span class="no">02</span><span class="tr">Air-gap/On-premise ortamlarda deklaratif altyapı + platformun kurulması</span><span class="en">Rolling out declarative infrastructure + platform in air-gapped/on-premise environments</span></h3>
+        <dl>
+          <dt><span class="tr">sorun</span><span class="en">problem</span></dt><dd><span class="tr">Saha ortamları internete kapalı: paketler, konteyner imajları ve Helm chart'ları dışarıdan çekilemiyor; buna rağmen her hedef ortama aynı platformun kurulması gerekiyor.</span><span class="en">Field environments are air-gapped: packages, container images and Helm charts cannot be pulled from outside, yet every target environment needs the same platform.</span></dd>
+          <dt><span class="tr">yaklaşım</span><span class="en">approach</span></dt><dd><span class="tr">İşletim sistemi depolarını, imajları ve Helm paketlerini Sonatype Nexus 3 üzerinde merkezileştirdim; KVM ve Proxmox VE kümeleri üzerinde Kubernetes'i, ağ (CNI, MetalLB, Ingress/Istio), depolama (Longhorn, NFS), sertifika (cert-manager) ve erişim izolasyonu (RBAC, NetworkPolicy) katmanlarıyla devreye aldım; işletim sistemi ve Kubernetes sıkılaştırmasını uyguladım.</span><span class="en">Centralized OS repositories, images and Helm packages on Sonatype Nexus 3; brought up Kubernetes on KVM and Proxmox VE clusters with its networking (CNI, MetalLB, Ingress/Istio), storage (Longhorn, NFS), certificate (cert-manager) and access-isolation (RBAC, NetworkPolicy) layers; applied OS and Kubernetes hardening.</span></dd>
+          <dt><span class="tr">sonuç</span><span class="en">outcome</span></dt><dd class="res"><span class="tr">Tüm hedef ortamlarda birebir aynı konfigürasyonla çalışan, sıkılaştırılmış Kubernetes platformu.</span><span class="en">A hardened Kubernetes platform running with an identical configuration on every target environment.</span></dd>
+        </dl>
+        <div class="chips"><span>Sonatype Nexus 3</span><span>Proxmox VE</span><span>KVM</span><span>MetalLB</span><span>Istio</span><span>Longhorn</span><span>cert-manager</span></div>
+      </article>
+      <article class="case">
+        <h3><span class="no">03</span><span class="tr">Monitoring ve Logging</span><span class="en">Monitoring and Logging</span></h3>
+        <dl>
+          <dt><span class="tr">sorun</span><span class="en">problem</span></dt><dd><span class="tr">Dağıtık uygulamaların ve altyapı bileşenlerinin metrik, log ve trace verileri tek bir yerden izlenemiyor.</span><span class="en">Metrics, logs and traces of distributed applications and infrastructure components cannot be followed from a single place.</span></dd>
+          <dt><span class="tr">yaklaşım</span><span class="en">approach</span></dt><dd><span class="tr">Metrik, log ve trace verilerini merkezi olarak toplayıp Prometheus, Grafana, Loki ve Elasticsearch yığınlarıyla analiz edilir hâle getirdim.</span><span class="en">Collected metrics, logs and traces centrally and made them analyzable with the Prometheus, Grafana, Loki and Elasticsearch stacks.</span></dd>
+          <dt><span class="tr">sonuç</span><span class="en">outcome</span></dt><dd class="res"><span class="tr">Proaktif alarm ve performans iyileştirme süreçleri.</span><span class="en">Proactive alerting and performance-tuning processes.</span></dd>
+        </dl>
+        <div class="chips"><span>Prometheus</span><span>Grafana</span><span>Loki</span><span>Elasticsearch</span></div>
+      </article>
+      <article class="case">
+        <h3><span class="no">04</span><span class="tr">Kesintisiz yükseltme ve felaket kurtarma</span><span class="en">Zero-downtime upgrades and disaster recovery</span></h3>
+        <dl>
+          <dt><span class="tr">sorun</span><span class="en">problem</span></dt><dd><span class="tr">Canlı ve saha ortamlarındaki kümelerin kesinti olmadan güncel, yamalı ve kurtarılabilir kalması gerekiyor.</span><span class="en">Production and field clusters have to stay up to date, patched and recoverable without downtime.</span></dd>
+          <dt><span class="tr">yaklaşım</span><span class="en">approach</span></dt><dd><span class="tr">Sürüm yükseltme, güvenlik yaması geçişi, etcd yedekleme/felaket kurtarma ve kapasite planlamayı standart Day-2 süreçlerine bağladım ve ekipçe yürütülmesini koordine ediyorum.</span><span class="en">Standardized upgrades, security patching, etcd backup/disaster recovery and capacity planning as Day-2 procedures, and coordinate the team running them.</span></dd>
+          <dt><span class="tr">sonuç</span><span class="en">outcome</span></dt><dd class="res"><span class="tr">Kesintisiz sürüm yükseltme ve standartlaşmış Day-2 operasyonları.</span><span class="en">Zero-downtime upgrades and standardized Day-2 operations.</span></dd>
+        </dl>
+        <div class="chips"><span>Kubernetes</span><span>etcd</span><span>Backup &amp; DR</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>kubectl get <span class="tr">yetkinlikler</span><span class="en">skills</span> --all-namespaces</span><span class="ttl"><span class="tr">Yetkinlikler</span><span class="en">Skills</span></span></h2>
+    <div class="tbl">
+      <div class="ns">
+        <h3>virtualization-hardware<small><span class="tr">Sanallaştırma &amp; Donanım</span><span class="en">Virtualization &amp; Hardware</span></small></h3>
+        <div class="chips"><span class="hot">Proxmox VE</span><span>KVM</span><span>VMware ESXi</span><span>Oracle VM Server</span><span>Bare-Metal (Dell, HPE, Cisco, Oracle)</span></div>
+      </div>
+      <div class="ns">
+        <h3>linux<small><span class="tr">Linux &amp; İşletim Sistemleri</span><span class="en">Linux &amp; Operating Systems</span></small></h3>
+        <div class="chips"><span class="hot">RHEL 6/7/8/9</span><span>Ubuntu Server</span><span>Oracle Linux (OEL)</span><span>Red Hat Satellite</span><span>LVM/RAID</span><span>CUBIC</span></div>
+      </div>
+      <div class="ns">
+        <h3>kubernetes<small><span class="tr">Kubernetes &amp; Konteyner</span><span class="en">Kubernetes &amp; Containers</span></small></h3>
+        <div class="chips"><span class="hot"><span class="tr">Air-Gapped Kubernetes Mimarisi</span><span class="en">Air-Gapped Kubernetes Architecture</span></span><span class="hot">RKE2</span><span>K3s</span><span>Rancher</span><span class="hot">Helm</span><span>Kustomize</span><span>Docker</span><span>containerd</span><span>etcd HA</span><span><span class="tr">etcd Yedekleme &amp; DR</span><span class="en">etcd Backup &amp; DR</span></span><span><span class="tr">Kesintisiz Küme Yükseltme</span><span class="en">Zero-Downtime Cluster Upgrades</span></span></div>
+      </div>
+      <div class="ns">
+        <h3>network-storage<small><span class="tr">Küme Ağı &amp; Depolama</span><span class="en">Cluster Networking &amp; Storage</span></small></h3>
+        <div class="chips"><span><span class="tr">CNI/CSI Yapılandırması</span><span class="en">CNI/CSI Configuration</span></span><span class="hot">MetalLB</span><span>Ingress</span><span class="hot">Istio</span><span>NGINX</span><span>CoreDNS</span><span>cert-manager</span><span class="hot">Longhorn</span><span>NFS</span></div>
+      </div>
+      <div class="ns">
+        <h3>security<small><span class="tr">Güvenlik &amp; Sıkılaştırma</span><span class="en">Security &amp; Hardening</span></small></h3>
+        <div class="chips"><span class="hot">Linux OS Hardening</span><span class="hot">Kubernetes Hardening</span><span>RBAC</span><span>NetworkPolicy</span></div>
+      </div>
+      <div class="ns">
+        <h3>automation-gitops<small><span class="tr">IaC &amp; CI/CD &amp; GitOps</span><span class="en">IaC &amp; CI/CD &amp; GitOps</span></small></h3>
+        <div class="chips"><span>Infrastructure as Code (IaC)</span><span class="hot">Terraform</span><span>OpenTofu</span><span>HashiCorp Packer</span><span class="hot">Ansible</span><span>Ansible AWX</span><span>Bash Scripting</span><span>Python</span><span>Git</span><span class="hot">Argo CD</span><span>Jenkins</span><span>Azure DevOps</span><span>Sonatype Nexus 3</span></div>
+      </div>
+      <div class="ns">
+        <h3>observability<small><span class="tr">İzleme &amp; Gözlemlenebilirlik</span><span class="en">Monitoring &amp; Observability</span></small></h3>
+        <div class="chips"><span class="hot">Prometheus</span><span class="hot">Grafana</span><span>Loki</span><span>ELK Stack (Elasticsearch, Logstash, Kibana)</span><span>Fluent Bit</span><span>Jaeger</span><span>Kiali</span><span>Zabbix</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>cat <span class="tr">egitim</span><span class="en">education</span>.yaml</span><span class="ttl"><span class="tr">Eğitim &amp; Dil</span><span class="en">Education &amp; Languages</span></span></h2>
+<pre class="yaml tr"><span class="k">egitim</span>:
+  - <span class="k">derece</span>: <span class="s">Lisans</span>
+    <span class="k">bolum</span>: <span class="s">Bilgisayar Mühendisliği</span>
+    <span class="k">universite</span>: <span class="s">Kırgızistan-Türkiye Manas Üniversitesi</span>
+    <span class="k">yil</span>: <span class="s">2010-2016</span>
+<span class="k">diller</span>:
+  - <span class="k">turkce</span>: <span class="s">Ana dil</span>
+  - <span class="k">ingilizce</span>: <span class="s">Mesleki Yeterlilik</span></pre>
+<pre class="yaml en"><span class="k">education</span>:
+  - <span class="k">degree</span>: <span class="s">Bachelor's</span>
+    <span class="k">major</span>: <span class="s">Computer Engineering</span>
+    <span class="k">university</span>: <span class="s">Kyrgyz-Turkish Manas University</span>
+    <span class="k">years</span>: <span class="s">2010-2016</span>
+<span class="k">languages</span>:
+  - <span class="k">turkish</span>: <span class="s">Native</span>
+  - <span class="k">english</span>: <span class="s">Professional working proficiency</span></pre>
+  </section>
+
+  <section id="contact">
+    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>./<span class="tr">iletisim</span><span class="en">contact</span>.sh</span><span class="ttl"><span class="tr">İletişim</span><span class="en">Contact</span></span></h2>
+    <div class="tbl contact">
+      <div class="row"><span>email</span><a id="mail" href="#contact">sercan [at] sercangezer [dot] com [dot] tr</a><button class="mini" id="copyBtn" type="button"><span class="tr">kopyala</span><span class="en">copy</span></button></div>
+      <div class="row"><span>linkedin</span><a href="https://www.linkedin.com/in/sercangezer/" target="_blank" rel="noopener me">linkedin.com/in/sercangezer</a><span></span></div>
+      <div class="row"><span>github</span><a href="https://github.com/sercangezer" target="_blank" rel="noopener me">github.com/sercangezer</a><span></span></div>
+      <div class="row"><span>youtube</span><a href="https://www.youtube.com/@SercanGEZER" target="_blank" rel="noopener me">youtube.com/@SercanGEZER</a><span></span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><span class="tr">Bu sayfa tek bir statik HTML dosyasıdır: framework yok, harici istek yok — air-gapped ortamda da açılır.</span><span class="en">This page is a single static HTML file: no framework, no external requests — it loads in an air-gapped environment too.</span></p>
+    <p>© <span id="yr">2027</span> Sercan Gezer <span aria-hidden="true">·</span> Connection to sercangezer.com.tr closed.</p>
+  </footer>
+</main>
+
+<div class="shell">
+  <div class="wrap">
+    <div id="out" role="log" aria-live="polite" hidden></div>
+    <form id="sh" autocomplete="off">
+      <label for="cli"><span class="user">guest@sercangezer:</span><b>~</b>$</label>
+      <input id="cli" type="text" spellcheck="false" autocapitalize="off" autocorrect="off" aria-label="Terminal" placeholder="help">
+      <kbd>/</kbd>
+    </form>
+  </div>
+</div>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var $ = function (id) { return document.getElementById(id); };
+  var L = function (tr, en) { return root.dataset.lang === 'tr' ? tr : en; };
+  root.classList.add('js');
+  var save = function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} };
+  var CV = '/SercanGEZER_Lead_Kubernetes_Platform_Engineer.pdf';
+  // address is assembled at runtime so it never appears in the page source (spam harvesters)
+  var MAIL = ['sercan', ['sercangezer', 'com', 'tr'].join('.')].join(String.fromCharCode(64));
+  var mailEl = $('mail');
+  function reveal() { mailEl.textContent = MAIL; mailEl.href = 'mai' + 'lto:' + MAIL; }
+  ['pointerenter', 'focus', 'touchstart'].forEach(function (ev) { mailEl.addEventListener(ev, reveal, { once: true, passive: true }); });
+
+  function setLang(l) { if (l !== root.dataset.lang) location.href = (l === 'en' ? '/en/' : '/') + location.hash; }
+  function setTheme(t) {
+    root.dataset.theme = t; save('theme', t);
+    document.querySelector('meta[name=theme-color]').content = t === 'dark' ? '#0a0d13' : '#f3f0e8';
+  }
+  function placeholder() { $('cli').placeholder = L('komut yaz — başlamak için: help', 'type a command — try: help'); }
+  placeholder();
+  $('themeBtn').onclick = function () { setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'); };
+
+  var now = new Date();
+  $('yr').textContent = now.getFullYear();
+
+  // typed hero command
+  var typed = $('typed'), full = typed.textContent;
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    typed.textContent = '';
+    var i = 0, iv = setInterval(function () {
+      typed.textContent = full.slice(0, ++i);
+      if (i >= full.length) clearInterval(iv);
+    }, 38);
+  }
+
+  function copyMail() {
+    if (navigator.clipboard) return navigator.clipboard.writeText(MAIL);
+    return Promise.reject();
+  }
+  $('copyBtn').onclick = function () {
+    var b = this, old = b.innerHTML;
+    copyMail().then(function () {
+      b.textContent = L('kopyalandı ✓', 'copied ✓');
+      setTimeout(function () { b.innerHTML = old; }, 1600);
+    }, reveal);
+  };
+
+  // ---- motion: staggered reveal + active nav link ----
+  var each = function (sel, fn, ctx) { Array.prototype.forEach.call((ctx || document).querySelectorAll(sel), fn); };
+  each('.hero .desc > *', function (el, i) { el.style.setProperty('--i', Math.floor(i / 2)); });
+  each('.hero .label', function (el, i) { el.style.setProperty('--i', i); });
+  each('main > section:not(.hero)', function (sec) {
+    sec.classList.add('reveal');
+    each('.row, .job, .ns, .case', function (el, i) {
+      el.style.setProperty('--i', i);
+      each('.chips > span', function (c, j) { c.style.setProperty('--i', i); c.style.setProperty('--j', j); }, el);
+    }, sec);
+  });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -40px 0px' });
+    each('section.reveal', function (sec) { io.observe(sec); });
+    var links = {};
+    each('.bar nav a', function (a) { links[a.getAttribute('href').slice(1)] = a; });
+    var spy = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var a = links[e.target.id]; if (!a || !e.isIntersecting) return;
+        each('.bar nav a.active', function (x) { x.classList.remove('active'); });
+        a.classList.add('active');
+        a.style.setProperty('--nav', getComputedStyle(e.target).getPropertyValue('--sec'));
+        if (a.offsetParent && a.parentNode.scrollWidth > a.parentNode.clientWidth)
+          a.parentNode.scrollTo({ left: a.offsetLeft - 20, behavior: 'smooth' });
+      });
+    }, { rootMargin: '-35% 0px -60% 0px' });
+    each('section[id]', function (sec) { spy.observe(sec); });
+  } else {
+    each('section.reveal', function (sec) { sec.classList.add('in'); });
+  }
+
+  // ---- command bar ----
+  var out = $('out'), cli = $('cli'), hist = [], hi = 0;
+  var sections = {
+    about: 'about', ozet: 'about', 'özet': 'about',
+    certs: 'certs', certificates: 'certs', sertifikalar: 'certs',
+    experience: 'experience', exp: 'experience', deneyim: 'experience',
+    work: 'work', solutions: 'work', cozumler: 'work', 'çözümler': 'work',
+    skills: 'skills', yetkinlikler: 'skills',
+    education: 'education', edu: 'education', egitim: 'education', 'eğitim': 'education',
+    contact: 'contact', iletisim: 'contact', 'iletişim': 'contact',
+    top: 'top', home: 'top'
+  };
+  function print(html, cls) {
+    var d = document.createElement('div');
+    if (cls) d.className = cls;
+    d.innerHTML = html;
+    out.appendChild(d); out.hidden = false; out.scrollTop = out.scrollHeight;
+  }
+  function esc(s) { return s.replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }); }
+  function go(id) {
+    var el = $(id);
+    el.scrollIntoView();
+    print(L('→ ' + id + ' bölümüne gidildi', '→ jumped to ' + id));
+  }
+  function help() {
+    print(L(
+      '<b>about</b> <b>certs</b> <b>experience</b> <b>work</b> <b>skills</b> <b>education</b> <b>contact</b>   bölüme git\n' +
+      '<b>whoami</b>            kısa özet\n' +
+      '<b>cv</b>                özgeçmişi indir (PDF)\n' +
+      '<b>email</b>             e-posta adresini kopyala\n' +
+      '<b>lang</b> tr|en        dili değiştir\n' +
+      '<b>theme</b> dark|light  temayı değiştir\n' +
+      '<b>clear</b>             çıktıyı temizle   (Esc de olur)',
+      '<b>about</b> <b>certs</b> <b>experience</b> <b>work</b> <b>skills</b> <b>education</b> <b>contact</b>   jump to section\n' +
+      '<b>whoami</b>            short summary\n' +
+      '<b>cv</b>                download résumé (PDF)\n' +
+      '<b>email</b>             copy e-mail address\n' +
+      '<b>lang</b> tr|en        switch language\n' +
+      '<b>theme</b> dark|light  switch theme\n' +
+      '<b>clear</b>             clear output   (Esc works too)'));
+  }
+  function run(raw) {
+    var line = raw.trim(); if (!line) return;
+    print(esc('$ ' + line), 'echo');
+    var a = line.toLowerCase().split(/\s+/), c = a[0], arg = a[1];
+    if (c === 'cd' || c === 'cat' || c === 'goto') { c = (arg || 'top').replace(/^[#\/.~]+|\.(md|yaml|sh)$/g, '') || 'top'; arg = null; }
+    c = c.replace(/^\.\//, '').replace(/\.sh$/, '');
+    if (sections[c]) return go(sections[c]);
+    switch (c) {
+      case 'help': case '?': case 'man': return help();
+      case 'ls': return print('about.md  certs/  experience/  skills/  education.yaml  contact.sh  cv.pdf');
+      case 'whoami': return print(L(
+        'Sercan Gezer — Lead On-Premise Kubernetes & Platform Engineer, CNCF Kubestronaut.\nAir-gapped ortamlarda Kubernetes platformları kuran ve işleten ekibin lideri. Ankara.',
+        'Sercan Gezer — Lead On-Premise Kubernetes & Platform Engineer, CNCF Kubestronaut.\nLeads the team that builds and runs Kubernetes platforms in air-gapped environments. Ankara.').replace(/&/g, '&amp;'));
+      case 'cv': case 'curl': case 'wget':
+        var l = document.createElement('a'); l.href = CV; l.download = ''; document.body.appendChild(l); l.click(); l.remove();
+        return print(L('özgeçmiş indiriliyor…', 'downloading cv.pdf…'));
+      case 'email': case 'mail':
+        return copyMail().then(function () { print(MAIL + L('  (panoya kopyalandı)', '  (copied to clipboard)')); },
+          function () { print(MAIL); });
+      case 'lang':
+        if (arg !== 'tr' && arg !== 'en') arg = root.dataset.lang === 'tr' ? 'en' : 'tr';
+        print('LANG=' + arg); return setLang(arg);
+      case 'theme':
+        if (arg !== 'dark' && arg !== 'light') arg = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        setTheme(arg); return print('THEME=' + arg);
+      case 'clear': case 'cls': out.innerHTML = ''; out.hidden = true; return;
+      case 'exit': case 'logout': out.innerHTML = ''; out.hidden = true; cli.blur(); return;
+      case 'sudo': return print(L('guest sudoers dosyasında değil. Bu olay raporlanacak.', 'guest is not in the sudoers file. This incident will be reported.'), 'err');
+      case 'kubectl': case 'k':
+        if (/nodes?|^no$/.test(a[2] || ''))
+          return print('NAME        STATUS   ROLES                  VERSION\nk8s-cp-01   Ready    control-plane,etcd     v1.34.1+rke2r1\nankara-01   Ready    worker,air-gapped      v1.34.1+rke2r1');
+        if (a[1] === 'get' && sections[a[2]]) return go(sections[a[2]]);
+        return print(L('Burası demo bir kabuk :) Gerçek küme air-gapped. Komutlar için: help', 'This is a demo shell :) The real cluster is air-gapped. Try: help'), 'err');
+      default:
+        print(esc(c) + L(': komut bulunamadı — komut listesi için <b>help</b>', ': command not found — type <b>help</b> for the list'), 'err');
+    }
+  }
+  $('sh').onsubmit = function (e) {
+    e.preventDefault();
+    var v = cli.value; cli.value = '';
+    if (v.trim()) { hist.push(v); hi = hist.length; }
+    run(v);
+  };
+  cli.onkeydown = function (e) {
+    if (e.key === 'ArrowUp' && hi > 0) { cli.value = hist[--hi]; e.preventDefault(); }
+    else if (e.key === 'ArrowDown') { hi = Math.min(hi + 1, hist.length); cli.value = hist[hi] || ''; e.preventDefault(); }
+  };
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { out.innerHTML = ''; out.hidden = true; cli.blur(); }
+    else if (e.key === '/' && document.activeElement !== cli && !e.ctrlKey && !e.metaKey) { e.preventDefault(); cli.focus(); }
+  });
+})();
+</script>
+</body>
+</html>

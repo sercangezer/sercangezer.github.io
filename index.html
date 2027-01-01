@@ -8,6 +8,9 @@
 <meta name="author" content="Sercan Gezer">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://sercangezer.com.tr/">
+<link rel="alternate" hreflang="tr" href="https://sercangezer.com.tr/">
+<link rel="alternate" hreflang="en" href="https://sercangezer.com.tr/en/">
+<link rel="alternate" hreflang="x-default" href="https://sercangezer.com.tr/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="/favicon.ico" sizes="16x16">
 <meta property="og:type" content="profile">
@@ -34,9 +37,7 @@
 <script>
 (function () {
   var d = document.documentElement, s = {};
-  try { s = { l: localStorage.getItem('lang'), t: localStorage.getItem('theme') }; } catch (e) {}
-  var lang = s.l === 'en' ? 'en' : 'tr';
-  d.dataset.lang = lang; d.lang = lang;
+  try { s = { t: localStorage.getItem('theme') }; } catch (e) {}
   if (s.t === 'light' || s.t === 'dark') d.dataset.theme = s.t;
 })();
 </script>
@@ -44,14 +45,14 @@
 :root {
   --bg: #0a0d13; --panel: #10151e; --line: #1f2836; --text: #c5cfdb; --dim: #7c899b;
   --bright: #f0f4f9; --accent: #6ea8ff; --ok: #4fd18b; --warn: #e8b04a;
-  --c1: #6ea8ff; --c2: #e8b04a; --c3: #4fd18b; --c4: #b794f6; --c5: #56c8d8; --c6: #ff8f70;
+  --c1: #6ea8ff; --c2: #e8b04a; --c3: #4fd18b; --c4: #b794f6; --c5: #56c8d8; --c6: #ff8f70; --c7: #f27fb8;
   --mono: "JetBrains Mono", "Cascadia Code", "Fira Code", "SF Mono", ui-monospace, Menlo, Consolas, "DejaVu Sans Mono", monospace;
   color-scheme: dark;
 }
 [data-theme="light"] {
   --bg: #f3f0e8; --panel: #fbf9f3; --line: #d8d2c3; --text: #30353d; --dim: #697180;
   --bright: #0d1015; --accent: #1f55c4; --ok: #157a46; --warn: #8f5d00;
-  --c1: #1f55c4; --c2: #8f5d00; --c3: #157a46; --c4: #6d3fc4; --c5: #0f7285; --c6: #b8431f;
+  --c1: #1f55c4; --c2: #8f5d00; --c3: #157a46; --c4: #6d3fc4; --c5: #0f7285; --c6: #b8431f; --c7: #ad2a6c;
   color-scheme: light;
 }
 *, *::before, *::after { box-sizing: border-box; }
@@ -83,10 +84,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .bar nav a:hover { color: var(--bright); text-decoration: none; }
 .toggles { display: flex; gap: .4rem; }
 .tg {
-  background: none; border: 1px solid var(--line); border-radius: 4px; color: var(--dim);
+  display: inline-block; text-align: center; background: none; border: 1px solid var(--line); border-radius: 4px; color: var(--dim);
   font-size: .78rem; padding: .18rem .5rem; line-height: 1.5;
 }
-.tg:hover { color: var(--bright); border-color: var(--dim); }
+.tg:hover { color: var(--bright); border-color: var(--dim); text-decoration: none; }
 
 /* prompt lines */
 .cmd { margin: 0 0 1.1rem; font-size: 1rem; font-weight: 400; color: var(--bright); overflow-wrap: anywhere; }
@@ -96,7 +97,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 section { padding: 2.6rem 0 0; --sec: var(--accent); }
 section + section { margin-top: 3rem; border-top: 1px solid var(--line); }
 #about { --sec: var(--c1); } #certs { --sec: var(--c2); } #experience { --sec: var(--c3); }
-#skills { --sec: var(--c4); } #education { --sec: var(--c5); } #contact { --sec: var(--c6); }
+#work { --sec: var(--c7); } #skills { --sec: var(--c4); } #education { --sec: var(--c5); } #contact { --sec: var(--c6); }
 .sec { margin: 0 0 1.3rem; font-weight: 400; }
 .sec .cmd { display: block; margin: 0 0 .5rem; font-size: .9rem; color: var(--dim); }
 .sec .cmd .ps { color: var(--sec); }
@@ -157,6 +158,16 @@ h1 {
 .exp .state { grid-column: 2; text-align: right; font-size: .82rem; color: var(--dim); }
 .exp .state.run { color: var(--ok); }
 
+/* cases */
+.case { padding: 1rem; }
+.case + .case { border-top: 1px solid var(--line); }
+.case h3 { margin: 0 0 .7rem; font-size: 1rem; color: var(--bright); }
+.case .no { color: var(--sec); margin-right: .8rem; font-weight: 400; }
+.case dl { display: grid; grid-template-columns: 6.5rem 1fr; gap: .35rem 1rem; margin: 0 0 .8rem; }
+.case dt { color: var(--sec); font-size: .88rem; }
+.case dd { margin: 0; }
+.case dd.res { color: var(--bright); }
+
 /* skills */
 .ns { display: grid; grid-template-columns: 14rem 1fr; gap: .4rem 1rem; padding: .9rem 1rem; }
 .ns + .ns { border-top: 1px solid var(--line); }
@@ -194,6 +205,14 @@ footer p { margin: 0 0 .3rem; }
 #out .err { color: var(--warn); }
 #out b { color: var(--accent); font-weight: 400; }
 
+@media (max-width: 960px) {
+  html { scroll-padding-top: 6.5rem; }
+  .bar .wrap { flex-wrap: wrap; height: auto; padding-top: .45rem; gap: 0 1rem; }
+  .toggles { margin-left: auto; }
+  .bar nav { order: 3; margin: 0 -1.25rem; padding: 0 1.25rem; width: calc(100% + 2.5rem); gap: 0; overflow-x: auto; scrollbar-width: none; }
+  .bar nav::-webkit-scrollbar { display: none; }
+  .bar nav a { padding: .55rem .9rem .6rem 0; white-space: nowrap; }
+}
 @media (max-width: 720px) {
   body { font-size: 14px; }
   html { scroll-padding-top: 6.5rem; }
@@ -216,6 +235,9 @@ footer p { margin: 0 0 .3rem; }
   .exp .job { grid-template-columns: 1fr; }
   .exp .when, .exp .state { grid-column: 1; text-align: left; }
   .ns { grid-template-columns: 1fr; }
+  .case dl { grid-template-columns: 1fr; gap: 0; }
+  .case dt { margin-top: .5rem; }
+  .case { padding: .8rem; }
   .contact .row { grid-template-columns: 1fr auto; }
   .contact .row > span:first-child { grid-column: 1 / -1; font-size: .8rem; }
 }
@@ -228,9 +250,9 @@ footer p { margin: 0 0 .3rem; }
 /* motion */
 .bar nav a { transition: color .2s; border-bottom: 2px solid transparent; }
 .bar nav a.active { color: var(--bright); border-bottom-color: var(--nav, var(--accent)); }
-.chips > span, .row, .job, .btn, .label, .tg { transition: transform .18s ease, border-color .18s, background-color .18s, color .18s, filter .18s; }
+.chips > span, .row, .job, .case, .btn, .label, .tg { transition: transform .18s ease, border-color .18s, background-color .18s, color .18s, filter .18s; }
 .chips > span:hover { transform: translateY(-2px); border-color: var(--sec); color: var(--bright); }
-.row:hover, .job:hover { background-color: color-mix(in srgb, var(--sec) 7%, transparent); }
+.row:hover, .job:hover, .case:hover { background-color: color-mix(in srgb, var(--sec) 7%, transparent); }
 .btn:hover { transform: translateY(-2px); }
 .btn:active { transform: none; }
 .btn.cv svg { transition: transform .2s; }
@@ -251,7 +273,7 @@ footer p { margin: 0 0 .3rem; }
   .js section.in .sec .cmd { animation: typeline .7s steps(30, end) both; }
   .js section.in .sec .ttl { animation: bar .5s .25s both, fade .5s .25s both; }
   .js section.in > .prose, .js section.in > .tbl, .js section.in > .yaml { animation: rise .55s .35s both; }
-  .js section.in .row, .js section.in .job, .js section.in .ns { animation: rise .45s both; animation-delay: calc(.45s + var(--i, 0) * .07s); }
+  .js section.in .row, .js section.in .job, .js section.in .ns, .js section.in .case { animation: rise .45s both; animation-delay: calc(.45s + var(--i, 0) * .07s); }
   .js section.in .chips > span { animation: pop .3s both; animation-delay: calc(.55s + var(--i, 0) * .07s + var(--j, 0) * .025s); }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -265,16 +287,17 @@ footer p { margin: 0 0 .3rem; }
 
 <header class="bar">
   <div class="wrap">
-    <a class="host" href="#top">sercan<i>@</i><span class="tr">bilgisayar-mühendisi</span><span class="en">computer-engineer</span></a>
+    <a class="host" href="#top">sercan<i>@</i>bilgisayar-mühendisi</a>
     <nav aria-label="Bölümler">
-      <a href="#about"><span class="tr">özet</span><span class="en">about</span></a>
-      <a href="#certs"><span class="tr">sertifikalar</span><span class="en">certs</span></a>
-      <a href="#experience"><span class="tr">deneyim</span><span class="en">experience</span></a>
-      <a href="#skills"><span class="tr">yetkinlikler</span><span class="en">skills</span></a>
-      <a href="#contact"><span class="tr">iletişim</span><span class="en">contact</span></a>
+      <a href="#about">özet</a>
+      <a href="#certs">sertifikalar</a>
+      <a href="#experience">deneyim</a>
+      <a href="#work">çözümler</a>
+      <a href="#skills">yetkinlikler</a>
+      <a href="#contact">iletişim</a>
     </nav>
     <div class="toggles">
-      <button class="tg" id="langBtn" type="button" aria-label="Dil / Language"><span class="tr">EN</span><span class="en">TR</span></button>
+      <a class="tg" id="langBtn" href="/en/" hreflang="en" lang="en" aria-label="English">EN</a>
       <button class="tg" id="themeBtn" type="button" aria-label="Tema / Theme">◐</button>
     </div>
   </div>
@@ -283,7 +306,7 @@ footer p { margin: 0 0 .3rem; }
 <main class="wrap" id="top">
 
   <section class="hero">
-    <p class="cmd"><span class="ps"><span class="user">sercan@<span class="tr">bilgisayar-mühendisi</span><span class="en">computer-engineer</span>:</span><b>~</b>$ </span><span id="typed">kubectl describe engineer sercan-gezer</span></p>
+    <p class="cmd"><span class="ps"><span class="user">sercan@bilgisayar-mühendisi:</span><b>~</b>$ </span><span id="typed">kubectl describe engineer sercan-gezer</span></p>
     <h1>Sercan Gezer<span class="cursor" aria-hidden="true"></span></h1>
     <p class="role">Lead On-Premise Kubernetes &amp; Platform Engineer <span aria-hidden="true">·</span> <b>CNCF Kubestronaut</b></p>
 
@@ -298,22 +321,22 @@ footer p { margin: 0 0 .3rem; }
     </dl>
 
     <div class="actions">
-      <a class="btn primary" href="#contact">./<span class="tr">iletisim</span><span class="en">contact</span>.sh</a>
-      <a class="btn cv" href="/SercanGEZER_Lead_Kubernetes_Platform_Engineer.pdf" download><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6.5 10.5 12 16l5.500-5.500M4 20h16"/></svg><span class="tr">Özgeçmişi indir</span><span class="en">Download CV</span> (PDF)</a>
+      <a class="btn primary" href="#contact">./iletisim.sh</a>
+      <a class="btn cv" href="/SercanGEZER_Lead_Kubernetes_Platform_Engineer.pdf" download><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6.5 10.5 12 16l5.500-5.500M4 20h16"/></svg>Özgeçmişi indir (PDF)</a>
     </div>
   </section>
 
   <section id="about">
-    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>cat <span class="tr">ozet</span><span class="en">about</span>.md</span><span class="ttl"><span class="tr">Özet</span><span class="en">About</span></span></h2>
-    <p class="prose tr">Kritik altyapı projelerinde mikroservis mimarisindeki kurumsal web uygulamalarının platform yaşam döngüsünde <mark>hem uygulayıcı hem de takım lideri</mark> olarak görev yapıyorum. Sanallaştırma katmanından başlayarak işletim sistemi, ağ ve <mark>on-premise Kubernetes</mark> kümelerinin uygulama ihtiyaçları doğrultusunda deklaratif (Infrastructure as Code) yaklaşımla oluşturulmasını ve otomasyonunu tasarlarken, ekibin teknik koordinasyonunu ve mentorluğunu yürütüyorum. Hazırladığımız hedef ortamlara yazılımın otomatik dağıtımını (<mark>CI/CD &amp; GitOps</mark>) yönetiyor; sistemin sürekli güncel ve stabil çalışmasını sağlayan gözlemlenebilirlik ve <mark>Day-2 operasyon</mark> süreçlerini koordine ediyorum.</p>
-    <p class="prose en">I work on the platform lifecycle of enterprise, microservice-based web applications in critical-infrastructure projects, <mark>both hands-on and as team lead</mark>. Starting from the virtualization layer, I design the declarative (Infrastructure as Code) provisioning and automation of operating systems, networking and <mark>on-premise Kubernetes</mark> clusters around application needs, while running the team's technical coordination and mentoring. I manage automated software delivery (<mark>CI/CD &amp; GitOps</mark>) to the environments we build, and coordinate the observability and <mark>Day-2 operations</mark> that keep systems up to date and stable.</p>
+    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>cat ozet.md</span><span class="ttl">Özet</span></h2>
+    <p class="prose">Kritik altyapı projelerinde mikroservis mimarisindeki kurumsal web uygulamalarının platform yaşam döngüsünde <mark>hem uygulayıcı hem de takım lideri</mark> olarak görev yapıyorum. Sanallaştırma katmanından başlayarak işletim sistemi, ağ ve <mark>on-premise Kubernetes</mark> kümelerinin uygulama ihtiyaçları doğrultusunda deklaratif (Infrastructure as Code) yaklaşımla oluşturulmasını ve otomasyonunu tasarlarken, ekibin teknik koordinasyonunu ve mentorluğunu yürütüyorum. Hazırladığımız hedef ortamlara yazılımın otomatik dağıtımını (<mark>CI/CD &amp; GitOps</mark>) yönetiyor; sistemin sürekli güncel ve stabil çalışmasını sağlayan gözlemlenebilirlik ve <mark>Day-2 operasyon</mark> süreçlerini koordine ediyorum.</p>
+    
   </section>
 
   <section id="certs">
-    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>kubectl get certificates -n cncf</span><span class="ttl"><span class="tr">Sertifikalar</span><span class="en">Certifications</span></span></h2>
+    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>kubectl get certificates -n cncf</span><span class="ttl">Sertifikalar</span></h2>
     <div class="tbl certs">
       <div class="thead"><span>NAME</span><span>DESCRIPTION</span><span>VERIFY</span></div>
-      <div class="row top"><strong>Kubestronaut</strong><span><span class="tr">CNCF Kubestronaut — beş Kubernetes sertifikasının tamamı</span><span class="en">CNCF Kubestronaut — all five Kubernetes certifications</span></span><a href="https://www.credly.com/badges/92d4fef9-bf40-47a4-8d69-64de7e81e6e8" target="_blank" rel="noopener">credly ↗</a></div>
+      <div class="row top"><strong>Kubestronaut</strong><span>CNCF Kubestronaut — beş Kubernetes sertifikasının tamamı</span><a href="https://www.credly.com/badges/92d4fef9-bf40-47a4-8d69-64de7e81e6e8" target="_blank" rel="noopener">credly ↗</a></div>
       <div class="row"><strong>CKS</strong><span>Certified Kubernetes Security Specialist</span><a href="https://www.credly.com/badges/0d00bc3c-571c-4f51-94b2-1217af8258d6" target="_blank" rel="noopener">credly ↗</a></div>
       <div class="row"><strong>CKA</strong><span>Certified Kubernetes Administrator</span><a href="https://www.credly.com/badges/73de909b-7530-4de1-a769-59e7e4492403" target="_blank" rel="noopener">credly ↗</a></div>
       <div class="row"><strong>CKAD</strong><span>Certified Kubernetes Application Developer</span><a href="https://www.credly.com/badges/39ef13fc-d773-400f-88a5-90ae4cfc3a95" target="_blank" rel="noopener">credly ↗</a></div>
@@ -323,18 +346,18 @@ footer p { margin: 0 0 .3rem; }
   </section>
 
   <section id="experience">
-    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>kubectl get deployments -n <span class="tr">kariyer</span><span class="en">career</span></span><span class="ttl"><span class="tr">İş Deneyimi</span><span class="en">Experience</span></span></h2>
+    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>kubectl get deployments -n kariyer</span><span class="ttl">İş Deneyimi</span></h2>
     <div class="tbl exp">
 
       <div class="job">
             <span class="title">Lead On-Premise Kubernetes &amp; Platform Engineer</span>
-            <span class="when">09/2023 → <span class="tr">halen</span><span class="en">present</span></span>
+            <span class="when">09/2023 → halen</span>
             <span class="org">ASELSAN SST <span aria-hidden="true">·</span> via ERKUT Savunma Havacılık ve Uzay Teknolojileri <span aria-hidden="true">·</span> Ankara</span>
             <span class="state run">Running</span>
       </div>
 
       <div class="job">
-            <span class="title"><span class="tr">Linux/Unix Sistem Yöneticisi</span><span class="en">Linux/Unix System Administrator</span></span>
+            <span class="title">Linux/Unix Sistem Yöneticisi</span>
             <span class="when">04/2023 → 09/2023</span>
             <span class="org">TÜRK TELEKOM <span aria-hidden="true">·</span> via GANTEK Teknoloji <span aria-hidden="true">·</span> Ankara</span>
             <span class="state">Completed</span>
@@ -348,7 +371,7 @@ footer p { margin: 0 0 .3rem; }
       </div>
 
       <div class="job">
-            <span class="title"><span class="tr">Sistem ve Teknoloji Uzmanı</span><span class="en">Systems &amp; Technology Specialist</span></span>
+            <span class="title">Sistem ve Teknoloji Uzmanı</span>
             <span class="when">03/2019 → 03/2022</span>
             <span class="org">S.S. Pancar Ekicileri Kooperatifleri Birliği (PANKOBİRLİK) <span aria-hidden="true">·</span> Ankara</span>
             <span class="state">Completed</span>
@@ -357,43 +380,85 @@ footer p { margin: 0 0 .3rem; }
     </div>
   </section>
 
+  <section id="work">
+    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>kubectl get cozumler</span><span class="ttl">Neyi Çözdüm</span></h2>
+    <div class="tbl cases">
+      <article class="case">
+        <h3><span class="no">01</span>Air-gap/On-premise ortamlarda deklaratif altyapı + platform kurulumunun geliştirilmesi</h3>
+        <dl>
+          <dt>sorun</dt><dd>İnternete kapalı, on-premise ortamlarda sanal sunucudan Kubernetes'e ve platform servislerine kadar her katmanın elle kurulması, ortamların birbirinden farklılaşmasına yol açıyor.</dd>
+          <dt>yaklaşım</dt><dd>Sunucu ve işletim sistemi katmanını OpenTofu, Terraform ve Packer ile deklaratif olarak tanımladım; Kubernetes kurulumu için Ansible tabanlı küme otomasyonları geliştirdim; platform bileşenlerinin paketleme ve dağıtımını Helm, Kustomize ve Argo CD üzerine kurdum.</dd>
+          <dt>sonuç</dt><dd class="res">Sanal sunucudan platform servislerine kadar kod olarak tanımlı, standart ve tekrarlanabilir bir kurulum.</dd>
+        </dl>
+        <div class="chips"><span>OpenTofu</span><span>Terraform</span><span>Packer</span><span>Ansible</span><span>Helm</span><span>Kustomize</span><span>Argo CD</span></div>
+      </article>
+      <article class="case">
+        <h3><span class="no">02</span>Air-gap/On-premise ortamlarda deklaratif altyapı + platformun kurulması</h3>
+        <dl>
+          <dt>sorun</dt><dd>Saha ortamları internete kapalı: paketler, konteyner imajları ve Helm chart'ları dışarıdan çekilemiyor; buna rağmen her hedef ortama aynı platformun kurulması gerekiyor.</dd>
+          <dt>yaklaşım</dt><dd>İşletim sistemi depolarını, imajları ve Helm paketlerini Sonatype Nexus 3 üzerinde merkezileştirdim; KVM ve Proxmox VE kümeleri üzerinde Kubernetes'i, ağ (CNI, MetalLB, Ingress/Istio), depolama (Longhorn, NFS), sertifika (cert-manager) ve erişim izolasyonu (RBAC, NetworkPolicy) katmanlarıyla devreye aldım; işletim sistemi ve Kubernetes sıkılaştırmasını uyguladım.</dd>
+          <dt>sonuç</dt><dd class="res">Tüm hedef ortamlarda birebir aynı konfigürasyonla çalışan, sıkılaştırılmış Kubernetes platformu.</dd>
+        </dl>
+        <div class="chips"><span>Sonatype Nexus 3</span><span>Proxmox VE</span><span>KVM</span><span>MetalLB</span><span>Istio</span><span>Longhorn</span><span>cert-manager</span></div>
+      </article>
+      <article class="case">
+        <h3><span class="no">03</span>Monitoring ve Logging</h3>
+        <dl>
+          <dt>sorun</dt><dd>Dağıtık uygulamaların ve altyapı bileşenlerinin metrik, log ve trace verileri tek bir yerden izlenemiyor.</dd>
+          <dt>yaklaşım</dt><dd>Metrik, log ve trace verilerini merkezi olarak toplayıp Prometheus, Grafana, Loki ve Elasticsearch yığınlarıyla analiz edilir hâle getirdim.</dd>
+          <dt>sonuç</dt><dd class="res">Proaktif alarm ve performans iyileştirme süreçleri.</dd>
+        </dl>
+        <div class="chips"><span>Prometheus</span><span>Grafana</span><span>Loki</span><span>Elasticsearch</span></div>
+      </article>
+      <article class="case">
+        <h3><span class="no">04</span>Kesintisiz yükseltme ve felaket kurtarma</h3>
+        <dl>
+          <dt>sorun</dt><dd>Canlı ve saha ortamlarındaki kümelerin kesinti olmadan güncel, yamalı ve kurtarılabilir kalması gerekiyor.</dd>
+          <dt>yaklaşım</dt><dd>Sürüm yükseltme, güvenlik yaması geçişi, etcd yedekleme/felaket kurtarma ve kapasite planlamayı standart Day-2 süreçlerine bağladım ve ekipçe yürütülmesini koordine ediyorum.</dd>
+          <dt>sonuç</dt><dd class="res">Kesintisiz sürüm yükseltme ve standartlaşmış Day-2 operasyonları.</dd>
+        </dl>
+        <div class="chips"><span>Kubernetes</span><span>etcd</span><span>Backup &amp; DR</span></div>
+      </article>
+    </div>
+  </section>
+
   <section id="skills">
-    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>kubectl get <span class="tr">yetkinlikler</span><span class="en">skills</span> --all-namespaces</span><span class="ttl"><span class="tr">Yetkinlikler</span><span class="en">Skills</span></span></h2>
+    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>kubectl get yetkinlikler --all-namespaces</span><span class="ttl">Yetkinlikler</span></h2>
     <div class="tbl">
       <div class="ns">
-        <h3>virtualization-hardware<small><span class="tr">Sanallaştırma &amp; Donanım</span><span class="en">Virtualization &amp; Hardware</span></small></h3>
+        <h3>virtualization-hardware<small>Sanallaştırma &amp; Donanım</small></h3>
         <div class="chips"><span class="hot">Proxmox VE</span><span>KVM</span><span>VMware ESXi</span><span>Oracle VM Server</span><span>Bare-Metal (Dell, HPE, Cisco, Oracle)</span></div>
       </div>
       <div class="ns">
-        <h3>linux<small><span class="tr">Linux &amp; İşletim Sistemleri</span><span class="en">Linux &amp; Operating Systems</span></small></h3>
+        <h3>linux<small>Linux &amp; İşletim Sistemleri</small></h3>
         <div class="chips"><span class="hot">RHEL 6/7/8/9</span><span>Ubuntu Server</span><span>Oracle Linux (OEL)</span><span>Red Hat Satellite</span><span>LVM/RAID</span><span>CUBIC</span></div>
       </div>
       <div class="ns">
-        <h3>kubernetes<small><span class="tr">Kubernetes &amp; Konteyner</span><span class="en">Kubernetes &amp; Containers</span></small></h3>
-        <div class="chips"><span class="hot"><span class="tr">Air-Gapped Kubernetes Mimarisi</span><span class="en">Air-Gapped Kubernetes Architecture</span></span><span class="hot">RKE2</span><span>K3s</span><span>Rancher</span><span class="hot">Helm</span><span>Kustomize</span><span>Docker</span><span>containerd</span><span>etcd HA</span><span><span class="tr">etcd Yedekleme &amp; DR</span><span class="en">etcd Backup &amp; DR</span></span><span><span class="tr">Kesintisiz Küme Yükseltme</span><span class="en">Zero-Downtime Cluster Upgrades</span></span></div>
+        <h3>kubernetes<small>Kubernetes &amp; Konteyner</small></h3>
+        <div class="chips"><span class="hot">Air-Gapped Kubernetes Mimarisi</span><span class="hot">RKE2</span><span>K3s</span><span>Rancher</span><span class="hot">Helm</span><span>Kustomize</span><span>Docker</span><span>containerd</span><span>etcd HA</span><span>etcd Yedekleme &amp; DR</span><span>Kesintisiz Küme Yükseltme</span></div>
       </div>
       <div class="ns">
-        <h3>network-storage<small><span class="tr">Küme Ağı &amp; Depolama</span><span class="en">Cluster Networking &amp; Storage</span></small></h3>
-        <div class="chips"><span><span class="tr">CNI/CSI Yapılandırması</span><span class="en">CNI/CSI Configuration</span></span><span class="hot">MetalLB</span><span>Ingress</span><span class="hot">Istio</span><span>NGINX</span><span>CoreDNS</span><span>cert-manager</span><span class="hot">Longhorn</span><span>NFS</span></div>
+        <h3>network-storage<small>Küme Ağı &amp; Depolama</small></h3>
+        <div class="chips"><span>CNI/CSI Yapılandırması</span><span class="hot">MetalLB</span><span>Ingress</span><span class="hot">Istio</span><span>NGINX</span><span>CoreDNS</span><span>cert-manager</span><span class="hot">Longhorn</span><span>NFS</span></div>
       </div>
       <div class="ns">
-        <h3>security<small><span class="tr">Güvenlik &amp; Sıkılaştırma</span><span class="en">Security &amp; Hardening</span></small></h3>
+        <h3>security<small>Güvenlik &amp; Sıkılaştırma</small></h3>
         <div class="chips"><span class="hot">Linux OS Hardening</span><span class="hot">Kubernetes Hardening</span><span>RBAC</span><span>NetworkPolicy</span></div>
       </div>
       <div class="ns">
-        <h3>automation-gitops<small><span class="tr">IaC &amp; CI/CD &amp; GitOps</span><span class="en">IaC &amp; CI/CD &amp; GitOps</span></small></h3>
+        <h3>automation-gitops<small>IaC &amp; CI/CD &amp; GitOps</small></h3>
         <div class="chips"><span>Infrastructure as Code (IaC)</span><span class="hot">Terraform</span><span>OpenTofu</span><span>HashiCorp Packer</span><span class="hot">Ansible</span><span>Ansible AWX</span><span>Bash Scripting</span><span>Python</span><span>Git</span><span class="hot">Argo CD</span><span>Jenkins</span><span>Azure DevOps</span><span>Sonatype Nexus 3</span></div>
       </div>
       <div class="ns">
-        <h3>observability<small><span class="tr">İzleme &amp; Gözlemlenebilirlik</span><span class="en">Monitoring &amp; Observability</span></small></h3>
+        <h3>observability<small>İzleme &amp; Gözlemlenebilirlik</small></h3>
         <div class="chips"><span class="hot">Prometheus</span><span class="hot">Grafana</span><span>Loki</span><span>ELK Stack (Elasticsearch, Logstash, Kibana)</span><span>Fluent Bit</span><span>Jaeger</span><span>Kiali</span><span>Zabbix</span></div>
       </div>
     </div>
   </section>
 
   <section id="education">
-    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>cat <span class="tr">egitim</span><span class="en">education</span>.yaml</span><span class="ttl"><span class="tr">Eğitim &amp; Dil</span><span class="en">Education &amp; Languages</span></span></h2>
-<pre class="yaml tr"><span class="k">egitim</span>:
+    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>cat egitim.yaml</span><span class="ttl">Eğitim &amp; Dil</span></h2>
+<pre class="yaml"><span class="k">egitim</span>:
   - <span class="k">derece</span>: <span class="s">Lisans</span>
     <span class="k">bolum</span>: <span class="s">Bilgisayar Mühendisliği</span>
     <span class="k">universite</span>: <span class="s">Kırgızistan-Türkiye Manas Üniversitesi</span>
@@ -401,20 +466,13 @@ footer p { margin: 0 0 .3rem; }
 <span class="k">diller</span>:
   - <span class="k">turkce</span>: <span class="s">Ana dil</span>
   - <span class="k">ingilizce</span>: <span class="s">Mesleki Yeterlilik</span></pre>
-<pre class="yaml en"><span class="k">education</span>:
-  - <span class="k">degree</span>: <span class="s">Bachelor's</span>
-    <span class="k">major</span>: <span class="s">Computer Engineering</span>
-    <span class="k">university</span>: <span class="s">Kyrgyz-Turkish Manas University</span>
-    <span class="k">years</span>: <span class="s">2010-2016</span>
-<span class="k">languages</span>:
-  - <span class="k">turkish</span>: <span class="s">Native</span>
-  - <span class="k">english</span>: <span class="s">Professional working proficiency</span></pre>
+
   </section>
 
   <section id="contact">
-    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>./<span class="tr">iletisim</span><span class="en">contact</span>.sh</span><span class="ttl"><span class="tr">İletişim</span><span class="en">Contact</span></span></h2>
+    <h2 class="sec"><span class="cmd"><span class="ps">$ </span>./iletisim.sh</span><span class="ttl">İletişim</span></h2>
     <div class="tbl contact">
-      <div class="row"><span>email</span><a id="mail" href="#contact">sercan [at] sercangezer [dot] com [dot] tr</a><button class="mini" id="copyBtn" type="button"><span class="tr">kopyala</span><span class="en">copy</span></button></div>
+      <div class="row"><span>email</span><a id="mail" href="#contact">sercan [at] sercangezer [dot] com [dot] tr</a><button class="mini" id="copyBtn" type="button">kopyala</button></div>
       <div class="row"><span>linkedin</span><a href="https://www.linkedin.com/in/sercangezer/" target="_blank" rel="noopener me">linkedin.com/in/sercangezer</a><span></span></div>
       <div class="row"><span>github</span><a href="https://github.com/sercangezer" target="_blank" rel="noopener me">github.com/sercangezer</a><span></span></div>
       <div class="row"><span>youtube</span><a href="https://www.youtube.com/@SercanGEZER" target="_blank" rel="noopener me">youtube.com/@SercanGEZER</a><span></span></div>
@@ -422,7 +480,7 @@ footer p { margin: 0 0 .3rem; }
   </section>
 
   <footer>
-    <p><span class="tr">Bu sayfa tek bir statik HTML dosyasıdır: framework yok, harici istek yok — air-gapped ortamda da açılır.</span><span class="en">This page is a single static HTML file: no framework, no external requests — it loads in an air-gapped environment too.</span></p>
+    <p>Bu sayfa tek bir statik HTML dosyasıdır: framework yok, harici istek yok — air-gapped ortamda da açılır.</p>
     <p>© <span id="yr">2027</span> Sercan Gezer <span aria-hidden="true">·</span> Connection to sercangezer.com.tr closed.</p>
   </footer>
 </main>
@@ -452,14 +510,13 @@ footer p { margin: 0 0 .3rem; }
   function reveal() { mailEl.textContent = MAIL; mailEl.href = 'mai' + 'lto:' + MAIL; }
   ['pointerenter', 'focus', 'touchstart'].forEach(function (ev) { mailEl.addEventListener(ev, reveal, { once: true, passive: true }); });
 
-  function setLang(l) { root.dataset.lang = l; root.lang = l; save('lang', l); placeholder(); }
+  function setLang(l) { if (l !== root.dataset.lang) location.href = (l === 'en' ? '/en/' : '/') + location.hash; }
   function setTheme(t) {
     root.dataset.theme = t; save('theme', t);
     document.querySelector('meta[name=theme-color]').content = t === 'dark' ? '#0a0d13' : '#f3f0e8';
   }
   function placeholder() { $('cli').placeholder = L('komut yaz — başlamak için: help', 'type a command — try: help'); }
   placeholder();
-  $('langBtn').onclick = function () { setLang(root.dataset.lang === 'tr' ? 'en' : 'tr'); };
   $('themeBtn').onclick = function () { setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'); };
 
   var now = new Date();
@@ -493,7 +550,7 @@ footer p { margin: 0 0 .3rem; }
   each('.hero .label', function (el, i) { el.style.setProperty('--i', i); });
   each('main > section:not(.hero)', function (sec) {
     sec.classList.add('reveal');
-    each('.row, .job, .ns', function (el, i) {
+    each('.row, .job, .ns, .case', function (el, i) {
       el.style.setProperty('--i', i);
       each('.chips > span', function (c, j) { c.style.setProperty('--i', i); c.style.setProperty('--j', j); }, el);
     }, sec);
@@ -526,6 +583,7 @@ footer p { margin: 0 0 .3rem; }
     about: 'about', ozet: 'about', 'özet': 'about',
     certs: 'certs', certificates: 'certs', sertifikalar: 'certs',
     experience: 'experience', exp: 'experience', deneyim: 'experience',
+    work: 'work', solutions: 'work', cozumler: 'work', 'çözümler': 'work',
     skills: 'skills', yetkinlikler: 'skills',
     education: 'education', edu: 'education', egitim: 'education', 'eğitim': 'education',
     contact: 'contact', iletisim: 'contact', 'iletişim': 'contact',
@@ -545,14 +603,14 @@ footer p { margin: 0 0 .3rem; }
   }
   function help() {
     print(L(
-      '<b>about</b> <b>certs</b> <b>experience</b> <b>skills</b> <b>education</b> <b>contact</b>   bölüme git\n' +
+      '<b>about</b> <b>certs</b> <b>experience</b> <b>work</b> <b>skills</b> <b>education</b> <b>contact</b>   bölüme git\n' +
       '<b>whoami</b>            kısa özet\n' +
       '<b>cv</b>                özgeçmişi indir (PDF)\n' +
       '<b>email</b>             e-posta adresini kopyala\n' +
       '<b>lang</b> tr|en        dili değiştir\n' +
       '<b>theme</b> dark|light  temayı değiştir\n' +
       '<b>clear</b>             çıktıyı temizle   (Esc de olur)',
-      '<b>about</b> <b>certs</b> <b>experience</b> <b>skills</b> <b>education</b> <b>contact</b>   jump to section\n' +
+      '<b>about</b> <b>certs</b> <b>experience</b> <b>work</b> <b>skills</b> <b>education</b> <b>contact</b>   jump to section\n' +
       '<b>whoami</b>            short summary\n' +
       '<b>cv</b>                download résumé (PDF)\n' +
       '<b>email</b>             copy e-mail address\n' +
@@ -581,7 +639,7 @@ footer p { margin: 0 0 .3rem; }
           function () { print(MAIL); });
       case 'lang':
         if (arg !== 'tr' && arg !== 'en') arg = root.dataset.lang === 'tr' ? 'en' : 'tr';
-        setLang(arg); return print('LANG=' + arg);
+        print('LANG=' + arg); return setLang(arg);
       case 'theme':
         if (arg !== 'dark' && arg !== 'light') arg = root.dataset.theme === 'dark' ? 'light' : 'dark';
         setTheme(arg); return print('THEME=' + arg);
